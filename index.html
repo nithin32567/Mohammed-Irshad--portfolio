@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOHAMMED IRSHAD</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/2c9530bec8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" id="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#services">service</a></li>
+                    <li><a href="#portfolio">works</a></li>
+                    <li><a href="#contact">contact</a></li>
+                    <i class="fa-solid fa-x" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text" data-aos="fade-up">
+                <p>Content Creater</p>
+                <h3>Hi,I'm <span id="name">Mohammed Irshad</span> <br> from India</h3>
+            </div>
+        </div>
+    </div>
+    <!-------------------------------------About me----------------------------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1" data-aos="fade-right">
+                    <img src="images/profile.png">
+                </div>
+                <div class="about-col-2" data-aos="fade-left">
+                    <h1 class="subtitle">About Me</h1>
+                    <p>I'm a dedicated and self-motivated creative with over three
+                        years of experience in wedding videography and photography
+                        , as Camera assistant
+                        capturing real moments with artistic storytelling. Alongside my
+                        camera work, I have hands-on experience as a web designer,
+                        giving me a strong sense of visual aesthetics, branding, and
+                        digital presentation.
+                        A true workaholic and smart worker, I constantly push myself to
+                        learn, improve, and deliver high-quality results. My passion lies
+                        in the camera and creative media field, where I aim to grow,
+                        contribute, and bring unique visual ideas to life </p>
+
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills', this)">skills</p>
+                        <p class="tab-links" onclick="opentab('experience', this)">experience</p>
+                        <p class="tab-links" onclick="opentab('education', this)">education</p>
+
+
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+
+                            <li><span>content creator</span><br>Videography / Photography </li><br>
+                            <li><span>video editing</span><br>VN / Cap Cut / Premier Pro</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents " id="experience">
+                        <ul>
+                            <li><span>2022 - 2023</span><br>camera assistant </li><br>
+                            <li><span>2023 -2025</span><br>Content creator at Neelima studios </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2018-2021</span><br>Bachelor of cumputer application</li><br>
+                            <li><span>2021-2022</span><br>python fullstack development</li><br>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------------sevices---------------------- -->
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up">My Services</h1>
+            <div class="services-list">
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-solid fa-computer"></i>
+                    <h2>video editing</h2>
+                    <p>
+                        I provide high-quality video editing services using VN, CapCut, and Adobe Premiere Pro,
+                        delivering polished, engaging, and professional results tailored to each project.
+                    </p>
+
+                </div>
+
+                <div data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-video"></i>
+                    <h2>videography</h2>
+                    <p>I offer professional videography services designed to capture impactful visuals and tell engaging
+                        stories. Every project is crafted with creativity, precision, and a cinematic approach to
+                        deliver high-quality results</p>
+                </div>
+
+                <div data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fa-solid fa-camera" style="color: #efedf5;"></i>
+                    <h2>photography</h2>
+                    <p>
+                        As a photographer, I focus on capturing powerful visuals that tell a story. Every shot is
+                        crafted with creativity, precision, and attention to detail.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-------------------------------------my work-------------------------------  -->
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up">My Works</h1>
+            <br>
+            <div class="work-list">
+                <div class="work" data-aos="fade-up">
+
+                    <img src="images/WED1.jpg">
+                </div>
+
+                <div class="work" data-aos="fade-up" data-aos-delay="100">
+
+                    <img src="images/WED2.jpg">
+                </div>
+
+                <div class="work" data-aos="fade-up" data-aos-delay="200">
+
+                    <img src="images/WED3.jpg">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="portfolio-bts">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up">BTS</h1>
+
+            <div class="work-list">
+                <div class="work" data-aos="zoom-in">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/bts3.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="100">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/bts5.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="200">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/bts2.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="300">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/bts1.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="400">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/bts4.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="portfolio-travels">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up">Travels</h1>
+
+            <div class="work-list ">
+
+                <div class="work" data-aos="zoom-in">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/location1.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="100">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/location2.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="200">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/location3.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="work" data-aos="zoom-in" data-aos-delay="300">
+
+                    <video controls autoplay muted loop poster controlsList="nodownload">
+                        <source src="videos/location4.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- --------------------contact---------------------------- -->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title" data-aos="fade-right">Contact Me</h1>
+                    <p><i class="fa-regular fa-envelope"></i> mohammedirshad12@gmaiil.com</p>
+
+                    <p><i class="fa-solid fa-phone"></i> +971507054041</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/johny_bravoiiiii?igsh=bjd0aHh1b2M3OTIz"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1DY66kUxsN/"><i class="fa-brands fa-facebook"></i></a>
+                        <a
+                            href="https://www.linkedin.com/in/mohammed-irshad-338b4a289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/Mohammed Irshad-CV.pdf" download class="btn">Download CV</a>
+                </div>
+                <div class="contact-right" data-aos="fade-left">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="text" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" id="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname, element) {
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+
+            element.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+        }
+
+    </script>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxqqhYhaEF5vfCEVrlUPOtcs-Es3lLO5O7T-hJLk7zcG5v9qGhULDTthzaRtQ74-6A_oQ/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "message sent successsfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
